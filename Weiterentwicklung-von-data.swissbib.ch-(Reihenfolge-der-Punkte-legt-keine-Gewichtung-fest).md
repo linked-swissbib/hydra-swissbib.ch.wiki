@@ -45,4 +45,4 @@ http://data.swissbib.ch/organisation/ALEX-PSCH
 
 Diese ist aber vorhanden.
 
-![Bildli](www.swissbib.org/images/subobjects.in.es.png)
+![Bildli](www.swissbib.org/images/subobjects.in.es.gif)
