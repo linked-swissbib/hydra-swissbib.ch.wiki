@@ -45,4 +45,4 @@ http://data.swissbib.ch/organisation/ALEX-PSCH
 
 Diese ist aber vorhanden.
 
-![Bildli](www.swissbib.org/images/subobjects.in.es.gif)
+![ES structure organisations](https://github.com/linked-swissbib/hydra-swissbib.ch/blob/master/notes/subobjects.in.es.gif)
