@@ -46,3 +46,25 @@ http://data.swissbib.ch/organisation/ALEX-PSCH
 Diese ist aber vorhanden.
 
 ![ES structure organisations](https://github.com/linked-swissbib/hydra-swissbib.ch/blob/master/notes/subobjects.in.es.gif)
+
+
+
+
+Mit den neuen Versionen der platform sollte das nicht so schwierig umzusetzen sein.
+
+
+4) wie gehen wir mit den prefixes in den Terms (keys) um? Ich denke wir sollten diese anbieten. Was tun wir sonst zum Beispiel mit gleichnamigen Termen aus unterschiedlichen Vokabularien.
+
+5) brauchen wir wirklich zwei Kontexte (einen API Kontext und einen aus dem RDF Datenmodell?) Können wir den vom RDF Datenmodell auch für api-platform verwenden?
+
+
+6) Integration von GraphQL (wird von der Platform in der neuen Version angeboten) Gibt uns das mehr Flexibilität?
+
+7) fixe kleinere aktuelle bugs (z.B. rdf/xml wird nicht angezeigt
+
+8) können wir Massendownloads anbieten (z.B. basierend auf cursormodell von ES) Lobid scheint das zu können.
+
+9) anstelle des eigenen template-Mechanismus den von ES verwenden?
+→ bräuchten wir dan noch die Drittlibrary zum Erstellen der Queries?
+(Definition der queries über Konfiguration -analog der searchspec in VuFind) sollte grundsätzlich erhalten bleiben, aber sollten wir es vielleicht zugunsten von mehr Flexibilität in der RDF Schnittstelle aufweichen oder aufgeben?
+→ ursprüngliches Entwicklungs
