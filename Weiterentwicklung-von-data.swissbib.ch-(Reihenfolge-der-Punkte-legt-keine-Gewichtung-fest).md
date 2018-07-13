@@ -68,3 +68,7 @@ Mit den neuen Versionen der platform sollte das nicht so schwierig umzusetzen se
 → bräuchten wir dan noch die Drittlibrary zum Erstellen der Queries?
 (Definition der queries über Konfiguration -analog der searchspec in VuFind) sollte grundsätzlich erhalten bleiben, aber sollten wir es vielleicht zugunsten von mehr Flexibilität in der RDF Schnittstelle aufweichen oder aufgeben?
 → ursprüngliches Entwicklungs
+
+
+# festgehaltene Fehler in github
+https://github.com/linked-swissbib/hydra-swissbib.ch/issues
