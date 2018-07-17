@@ -26,6 +26,9 @@ Können wir es ermöglichen, nach Namen von Personen zu suchen und als Ergebnis 
 
 Dies geht wohl nur, wenn wir entwder in die API-middleware oder den ES Adapter mehr logik hinterlegen
 
+@Silvia: Welche weiteren Wünsche an die Abfrage hast Du?
+
+
 # Erstellen eines openrefine Endpoints auf Basis der Restschnittstelle
 
 HBZ lobid bietet unterdessen einen solchen Endpoint an. 
@@ -33,8 +36,6 @@ https://lobid.org/gnd/api#openrefine
 http://blog.lobid.org/2018/06/07/lobid-gnd.html
 
 Können wir das umsetzen?
-
-@Silvia: Welche weiteren Wünsche an die Abfrage hast Du?
 
 # Möglichkeit  zur Abbildung von Subobjects (or related objects)
 
