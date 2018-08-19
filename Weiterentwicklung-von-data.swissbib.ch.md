@@ -38,13 +38,15 @@ curl -X GET "http://data.swissbib.ch/person?q=*dbpedia*&fields=sameAs" -H  "acce
 Dies liefert jedoch 0 Treffer zurück
 
 Auf Ebene ES wird eine wildcard-query so umgesetzt:
+
+```
 curl -s -X GET "localhost:8080/lsb/_search" -H 'Content-Type: application/json' -d'
 {
     "query": {
         "wildcard" : { "owl:sameAs" : { "value" : "*viaf*" } }
     }
 }' | python -m json.tool
-
+```
 Wie können wir das auf der API Ebene umsetzen
 
 
