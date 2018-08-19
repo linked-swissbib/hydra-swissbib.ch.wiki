@@ -28,6 +28,10 @@ Dies geht wohl nur, wenn wir entwder in die API-middleware oder den ES Adapter m
 
 @Silvia: Welche weiteren Wünsche an die Abfrage hast Du?
 
+häufig ist auch eine einfache ES-exists Abfrage sinnvoll. Beispiel: zeige mir alle Person entitities mit einer property sameAs (Verknüpft mit einem anderen repository).
+Denkbar ist die Abfrage: curl -X GET "http://data.swissbib.ch/person?fields=sameAs" -H  "accept: application/ld+json"
+Da ich jedoch keinen Wert angebe, werden mir alle Personen zurückgeliefert
+
 
 # Erstellen eines openrefine Endpoints auf Basis der Restschnittstelle
 
