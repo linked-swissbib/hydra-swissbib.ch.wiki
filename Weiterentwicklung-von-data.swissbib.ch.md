@@ -32,6 +32,23 @@ häufig ist auch eine einfache ES-exists Abfrage sinnvoll. Beispiel: zeige mir a
 Denkbar ist die Abfrage: curl -X GET "http://data.swissbib.ch/person?fields=sameAs" -H  "accept: application/ld+json"
 Da ich jedoch keinen Wert angebe, werden mir alle Personen zurückgeliefert
 
+Man könnte sich auch diese Abfrage vorstellen:
+curl -X GET "http://data.swissbib.ch/person?q=*dbpedia*&fields=sameAs" -H  "accept: application/ld+json"
+
+Dies liefert jedoch 0 Treffer zurück
+
+Auf Ebene ES wird eine wildcard-query so umgesetzt:
+curl -s -X GET "localhost:8080/lsb/_search" -H 'Content-Type: application/json' -d'
+{
+    "query": {
+        "wildcard" : { "owl:sameAs" : { "value" : "*viaf*" } }
+    }
+}' | python -m json.tool
+
+Wie können wir das auf der API Ebene umsetzen
+
+
+
 
 # Erstellen eines openrefine Endpoints auf Basis der Restschnittstelle
 
