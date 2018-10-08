@@ -108,3 +108,5 @@ man sollte sich anschauen, ob die ES templates gleichwertig zu der Kombination D
 
 # festgehaltene Fehler in github
 https://github.com/linked-swissbib/hydra-swissbib.ch/issues
+oder
+https://trello.com/c/Xh4mZYi0/222-hydra-swissbibch-nachricht-benutzer-fehler-bei-aufruf-einer-libadmin-organisation
