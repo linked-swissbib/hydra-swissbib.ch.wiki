@@ -64,6 +64,8 @@ Können wir das umsetzen?
 
 wir können keine related objects abbilden, z.B. Adresse bei Organisationen
 http://data.swissbib.ch/organisation/ALEX-PSCH 
+auf der neuen lobid - based API wird eine Abfrage (ohne templates) so aussehen können:
+[institution mit Adresse](http://localhost:9000/organisation?q=@id:http\:\/\/data.swissbib.ch\/organisation\/ALEX-PSCH)
 
 Diese ist aber vorhanden.
 
